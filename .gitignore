@@ -1,0 +1,9 @@
+data/linkedin-jobs-africa.csv
+data/linkedin-jobs-canada.csv
+data/linkedin-jobs-usa.csv
+.venv/
+__pycache__/
+*.pyc
+.idea/
+*.iml
+jobs.db
